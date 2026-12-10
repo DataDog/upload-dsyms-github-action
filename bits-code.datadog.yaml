@@ -1,0 +1,9 @@
+schema-version: v1
+dependencyUpdates:
+  postUpgradeTasks:
+    commands:
+      - 'if ! git diff --quiet HEAD -- '':(glob)**/package.json'' '':(glob)**/package-lock.json'' '':(glob)**/yarn.lock'' '':(glob)**/pnpm-lock.yaml''; then'
+      - 'yarn install --frozen-lockfile --ignore-scripts'
+      - 'yarn build'
+      - 'yarn package'
+      - 'fi'
