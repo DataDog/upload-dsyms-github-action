@@ -1,6 +1,7 @@
 schema-version: v1
 dependencyUpdates:
   postUpgradeTasks:
+    # Bits joins these commands with newlines into one script, so `if` and `fi` can be separate entries.
     commands:
       - 'if ! git diff --quiet HEAD -- '':(glob)**/package.json'' '':(glob)**/package-lock.json'' '':(glob)**/yarn.lock'' '':(glob)**/pnpm-lock.yaml''; then'
       - 'yarn install --frozen-lockfile --ignore-scripts'
