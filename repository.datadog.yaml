@@ -1,0 +1,5 @@
+schema-version: v1
+kind: mergequeue
+enable: true
+# CI runs in GitHub Actions, including on merge queue working branches.
+gitlab_check_enable: false
