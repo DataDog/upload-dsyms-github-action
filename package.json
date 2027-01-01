@@ -26,28 +26,28 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "2.0.3",
-    "@datadog/datadog-ci": "5.9.0",
-    "@datadog/datadog-ci-base": "5.9.0",
-    "axios": "^1.20.0",
-    "glob": "14.0.6"
+    "@actions/core": "3.0.1",
+    "@datadog/datadog-ci": "6.0.0",
+    "@datadog/datadog-ci-base": "6.0.0",
+    "axios": "^1.23.0",
+    "glob": "15.0.20"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.5",
+    "@eslint/eslintrc": "^3.3.7",
     "@types/jest": "30.0.0",
-    "@types/node": "25.4.0",
-    "@vercel/ncc": "^0.38.4",
-    "eslint": "9.39.4",
-    "eslint-plugin-github": "^6.0.0",
-    "eslint-plugin-jest": "^29.15.0",
-    "eslint-plugin-prettier": "5.5.5",
+    "@types/node": "26.6.12",
+    "@vercel/ncc": "^0.45.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-github": "^6.1.2",
+    "eslint-plugin-jest": "^29.18.15",
+    "eslint-plugin-prettier": "5.5.7",
     "globals": "^17.4.0",
-    "jest": "30.2.0",
-    "js-yaml": "^4.3.2",
-    "prettier": "3.8.1",
-    "ts-jest": "29.4.6",
-    "typescript": "5.9.3",
-    "typescript-eslint": "8.57.0"
+    "jest": "30.5.2",
+    "js-yaml": "^5.6.2",
+    "prettier": "3.10.3",
+    "ts-jest": "29.4.16",
+    "typescript": "7.1.2",
+    "typescript-eslint": "8.79.0"
   },
   "overrides": {
     "simple-git": ">=3.25.0"
